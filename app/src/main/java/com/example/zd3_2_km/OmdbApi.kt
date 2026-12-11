@@ -7,7 +7,7 @@ import java.net.URLEncoder
 
 object OmdbApi {
 
-    // Демонстрационный ключ OMDb API. При необходимости замените на свой ключ с omdbapi.com.
+    
     private const val API_KEY = "trilogy"
     private const val BASE_URL = "https://www.omdbapi.com/"
 
